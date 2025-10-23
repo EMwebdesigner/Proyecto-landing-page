@@ -1,0 +1,285 @@
+@charset 'UTF-8';
+
+:root {
+
+    --c_violet400: hsl(257, 40%, 49%);
+    --c_magenta400: hsl(300, 69%, 71%);
+    --c_magenta500: hsl(300, 71%, 55%);
+    --c_black00: rgba(0,0,0,0.3);
+    --c_white00: rgba(255,255,255);  
+    --c_white01: rgba(255,255,255,0.8);
+
+
+    --f_familyPrimary: 'Opensans', sans-serif;
+    --f_familyHeadinghs: 'Poppins', sans-serif;
+}
+
+*{margin: 0;
+  padding: 0;
+ box-sizing: border-box;}
+
+figure {display: grid;}
+
+.Body {font-family: var(--f_familyPrimary);
+    
+    width: calc(100% - 4rem);
+    height: 100dvh;
+
+      height: auto;
+      background-image: url("/images/bg-desktop.svg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-color: var(--c_violet400);
+
+      margin: 0 2rem;
+      padding-inline: 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+
+}
+
+
+/* --------------- comienzo Header --------------- */
+
+.Header {height: auto;
+        margin-block: 1rem 3rem;
+
+        & figure {
+
+            & img {height: 3rem}
+        }
+}
+
+
+/* --------------- comienzo Main --------------- */
+
+.Main {
+
+        & .section {
+
+            & .article{ display: flex;
+                justify-content: space-between;
+                gap: 4rem;
+                align-items: flex-start;
+
+
+                & figure {
+
+                    & img {height: 400px;}
+                }
+
+                & .container {color: white;
+                              padding-right: 4rem;
+
+                    & .title {margin-block: 2rem;
+                            padding-right: 2rem;
+                            font-size: 2rem;
+                            font-family: var(--f_familyHeadinghs);
+                            font-weight: 600;}
+
+                    /* & .paragrah {} */
+
+                    & .link {display: inline-block;
+                            margin-block: 1rem;
+                            padding: .8rem 3.5rem;
+                            background-color: white;
+                            border: 2px solid var(--c_violet400);
+                            border-radius: 2rem;
+                            text-decoration: none;
+                            font-weight: 500;
+                            box-shadow: 3px 3px 6px 1px var(--c_black00);}
+
+                    & .link:hover {background-color: var(--c_magenta400);
+                                   color: var(--c_white00);}
+                }
+            }
+        }
+}
+
+
+/* --------------- comienzo Footer --------------- */
+
+.Footer {
+
+    & .section{
+        & .article{
+            & .menu{display: flex;
+                    list-style-type: none;
+                    justify-content: flex-end;
+                    gap: 1rem;
+
+                & .menu_item {
+
+                    & .menu_link {
+
+                        & figure {
+
+                            & svg {color: var(--c_white00)}
+
+                            & svg:hover {color: var(--c_magenta500)}
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+/* ------------------------------------------------------------------------------------------ */
+
+
+
+@media screen and (min-width: 680px) and (max-width: 980px) {
+    
+.Body {background-image: url(/images/bg-mobile.svg);
+
+
+
+
+    .Main {
+
+            & .section {
+
+                & .article{flex-direction: column;
+                    justify-content: flex-start;
+                    gap: 2rem;
+                    align-items: flex-start;
+
+                    & figure {margin: auto;
+                    }
+
+                    & .container {text-align: center;
+                        padding-inline: 4rem;
+                    
+                        & .title {padding-right: 0;}
+
+                        & .paragrah {text-align: justify;}
+
+                        & .link {margin-block: 2rem 5rem;}
+                    }
+                }
+            }
+    }
+
+    .Footer {margin-bottom: 2rem;
+            
+        & .section{
+            & .article{
+                & .menu{justify-content: center;
+                        gap: 2rem;}
+            }
+        }
+    
+    }
+
+}
+
+
+}
+
+/* ------------------------------------------------------------------------------------------ */
+
+
+
+
+@media screen and (max-width: 680px) {
+
+    .Body {background-image: url(/images/bg-mobile.svg);
+           padding-inline: 2rem;
+           align-items: center;
+           height: 100dvh;
+           width: 100%;
+           margin: auto;
+           justify-content: flex-start;
+
+/* --------------- comienzo Header --------------- */
+
+        .Header {align-self: flex-start;
+                 margin-block: 2rem 4rem;
+
+            & figure {
+
+                & img {height: 2.5rem;}
+            }
+        }
+
+/* --------------- comienzo Main --------------- */
+
+        .Main {
+
+            & .section {
+
+                & .article{display: flex;
+                    flex-direction: column;
+                    justify-content: flex-start;
+                    gap: 2rem;
+                    align-items: center;
+
+
+                    & figure {
+
+                        & img {height: 200px;
+                        }
+                    }
+                    
+                    & .container {text-align: center;
+                                  padding-right: 0; 
+
+                        & .title {margin-block: 3rem 1srem;
+                                  font-size: 1.5rem; 
+                                  padding-right: 0; 
+                                }
+
+                        & .paragrah {font-size: 15px;
+                                     line-height: 1.6;
+                                     color: var(--c_white01); 
+                                    }
+
+                        & .link {
+                                 margin-block: 2rem 5rem;
+                                 padding: .8rem 5rem;
+                                }
+                    
+                    }
+                }
+            }
+        }      
+
+        .Footer {
+
+            & .section{
+                & .article{
+                    & .menu{margin-bottom: 2rem;
+                            justify-content: flex-end;
+                            
+
+                        & .menu_item {}
+                    }
+                }
+            }
+        }
+    } 
+}
+
+/* Media Queries 
+
+@media screen and (min-width: 680px) and (max-width: 1100px) {
+    
+.Body {background-image: url(/images/bg-mobile.svg);
+        }
+
+}
+
+@media screen and (max-width: 680px:) {
+
+    .section { 
+
+        & .article {
+            flex-direction: column;
+        }
+    }
+}
+    
