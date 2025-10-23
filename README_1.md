@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Frontend Mentor - Huddle landing page with single introductory section
 
 ![Design preview for the Huddle landing page with single introductory section](./design/desktop-preview.jpg)
@@ -90,3 +91,7 @@ We love receiving feedback! We're always looking to improve our challenges and o
 This challenge is completely free. Please share it with anyone who will find it useful for practice.
 
 **Have fun building!** 🚀
+=======
+# Proyecto-landing-page
+Proyecto realizado durante mi curso de Desarrollo web con html y css, dictado por EducacionIT.
+>>>>>>> 94ae72b014384343f5689b4281d0b7b04376fc0a
